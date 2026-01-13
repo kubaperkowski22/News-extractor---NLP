@@ -1,0 +1,303 @@
+text;label
+Firma podpisała nową umowę;biznes
+Spółka przejęła lokalnego konkurenta;biznes
+Zarząd ogłosił zmiany kadrowe;biznes
+Bank otworzył nowy oddział;biznes
+Firma zwiększyła zyski;biznes
+Spółka zainwestowała w technologię;biznes
+Koncern połączył dwie marki;biznes
+Firma zwolniła pracowników;biznes
+Spółka rozpoczęła ekspansję;biznes
+Przedsiębiorstwo ogłosiło upadłość;biznes
+Rząd przyjął nową ustawę;polityka
+Premier wygłosił przemówienie;polityka
+Minister podał się do dymisji;polityka
+Sejm uchwalił budżet;polityka
+Prezydent podpisał ustawę;polityka
+Partia wygrała wybory;polityka
+Parlament rozpoczął obrady;polityka
+Rząd zapowiedział reformę;polityka
+Polityk skomentował sytuację;polityka
+Senat odrzucił poprawki;polityka
+Uczeń napisał sprawdzian;szkoła
+Nauczyciel zadał pracę domową;szkoła
+Szkoła rozpoczęła rekrutację;szkoła
+Uczeń otrzymał ocenę;szkoła
+Dyrektor zamknął szkołę;szkoła
+Klasa pojechała na wycieczkę;szkoła
+Uczniowie pisali egzamin;szkoła
+Nauczyciel prowadził lekcję;szkoła
+Szkoła organizuje konkurs;szkoła
+Uczeń opuścił zajęcia;szkoła
+Drużyna wygrała mecz;sport
+Zawodnik strzelił gola;sport
+Klub podpisał kontrakt;sport
+Trener ogłosił skład;sport
+Zespół przegrał spotkanie;sport
+Mecz zakończył się remisem;sport
+Sportowiec pobił rekord;sport
+Drużyna awansowała;sport
+Zawody odbyły się w hali;sport
+Sędzia zakończył mecz;sport
+Kucharz ugotował zupę;jedzenie
+Klient zamówił pizzę;jedzenie
+Restauracja serwuje obiady;jedzenie
+Dziecko zjadło kanapkę;jedzenie
+Szef kuchni przygotował deser;jedzenie
+Kelner podał danie;jedzenie
+Goście jedli kolację;jedzenie
+Rodzina ugotowała obiad;jedzenie
+Piekarz upiekł chleb;jedzenie
+Kucharz smażył mięso;jedzenie
+Na stole leżała książka;brak_zdarzenia
+Niebo było zachmurzone;brak_zdarzenia
+W pokoju panowała cisza;brak_zdarzenia
+Drzewo rosło przy drodze;brak_zdarzenia
+Okno było otwarte;brak_zdarzenia
+Na ścianie wisiał obraz;brak_zdarzenia
+Zegar tykał cicho;brak_zdarzenia
+Ulica była pusta;brak_zdarzenia
+Na parapecie stał kwiat;brak_zdarzenia
+Powietrze było chłodne;brak_zdarzenia
+Podłoga była czysta;brak_zdarzenia
+Na biurku stała lampka;brak_zdarzenia
+Światło wpadało przez okno;brak_zdarzenia
+Zasłony były zasunięte;brak_zdarzenia
+Pokój był jasny;brak_zdarzenia
+Na stole leżały klucze;brak_zdarzenia
+W oddali widać było las;brak_zdarzenia
+Drzwi były zamknięte;brak_zdarzenia
+Wiatr poruszał liście;brak_zdarzenia
+Niebo było jasne;brak_zdarzenia
+Na półce stały książki;brak_zdarzenia
+Cisza była głęboka;brak_zdarzenia
+Trawa była zielona;brak_zdarzenia
+Na suficie była lampa;brak_zdarzenia
+Powietrze pachniało deszczem;brak_zdarzenia
+Światło było przytłumione;brak_zdarzenia
+Na chodniku leżał kamień;brak_zdarzenia
+Pokój był pusty;brak_zdarzenia
+Na parapecie leżał notes;brak_zdarzenia
+Drzewo miało szeroką koronę;brak_zdarzenia
+Zegar wisiał na ścianie;brak_zdarzenia
+Niebo miało szary kolor;brak_zdarzenia
+W pokoju było ciepło;brak_zdarzenia
+Na stole stał kubek;brak_zdarzenia
+Powietrze było suche;brak_zdarzenia
+Ulica była długa;brak_zdarzenia
+Na półce leżał zeszyt;brak_zdarzenia
+Ściany były jasne;brak_zdarzenia
+W oddali słychać było ptaki;brak_zdarzenia
+Podłoga skrzypiała;brak_zdarzenia
+Na biurku leżała kartka;brak_zdarzenia
+Pokój był spokojny;brak_zdarzenia
+Zasłona miała wzór;brak_zdarzenia
+Na parapecie stała świeca;brak_zdarzenia
+Światło było naturalne;brak_zdarzenia
+Powietrze było świeże;brak_zdarzenia
+Na stole była serwetka;brak_zdarzenia
+Drzwi miały metalową klamkę;brak_zdarzenia
+Spółka ogłosiła nową strategię;biznes
+Firma otworzyła fabrykę;biznes
+Koncern zmniejszył koszty;biznes
+Zarząd zatwierdził budżet;biznes
+Spółka sprzedała udziały;biznes
+Firma podpisała kontrakt z partnerem;biznes
+Bank udzielił kredytu;biznes
+Przedsiębiorstwo zwiększyło produkcję;biznes
+Spółka zakończyła projekt;biznes
+Firma wprowadziła nowy produkt;biznes
+Rząd ogłosił nowe przepisy;polityka
+Minister przedstawił plan;polityka
+Premier spotkał się z ambasadorem;polityka
+Sejm odrzucił projekt ustawy;polityka
+Prezydent mianował ministra;polityka
+Partia zaprezentowała program;polityka
+Rząd zakończył negocjacje;polityka
+Politycy debatowali w parlamencie;polityka
+Komisja rozpoczęła prace;polityka
+Senator wygłosił oświadczenie;polityka
+Uczeń odpowiedział przy tablicy;szkoła
+Nauczyciel sprawdził obecność;szkoła
+Szkoła zorganizowała apel;szkoła
+Uczeń zapisał się na zajęcia;szkoła
+Klasa rozpoczęła lekcję;szkoła
+Nauczyciel ocenił test;szkoła
+Uczniowie przygotowali prezentację;szkoła
+Szkoła ogłosiła wyniki;szkoła
+Uczeń poprawił ocenę;szkoła
+Dyrektor przedstawił regulamin;szkoła
+Zawodnik wygrał bieg;sport
+Drużyna rozpoczęła trening;sport
+Klub zmienił trenera;sport
+Zespół zdobył mistrzostwo;sport
+Sportowiec doznał kontuzji;sport
+Mecz rozpoczął się punktualnie;sport
+Zawodnicy weszli na boisko;sport
+Turniej odbył się w hali;sport
+Drużyna zajęła pierwsze miejsce;sport
+Sędzia podyktował rzut karny;sport
+Kucharz przygotował śniadanie;jedzenie
+Rodzina zjadła kolację;jedzenie
+Kelner przyniósł rachunek;jedzenie
+Gość zamówił deser;jedzenie
+Restauracja podała zupę;jedzenie
+Dziecko jadło obiad;jedzenie
+Szef kuchni doprawił danie;jedzenie
+Klient wybrał sałatkę;jedzenie
+Piekarnia sprzedaje bułki;jedzenie
+Kucharz kroił warzywa;jedzenie
+Na biurku stał zegar;brak_zdarzenia
+Drzwi miały jasny kolor;brak_zdarzenia
+W rogu stała lampa;brak_zdarzenia
+Na stole leżała kartka;brak_zdarzenia
+Drużyna wygrała mecz;sport
+Zawodnik strzelił gola;sport
+Trener poprowadził trening;sport
+Zespół przegrał spotkanie;sport
+Mecz zakończył się remisem;sport
+Sportowiec pobił rekord;sport
+Klub podpisał kontrakt;sport
+Zawodnik doznał kontuzji;sport
+Drużyna rozpoczęła sezon;sport
+Turniej odbył się w hali;sport
+Zespół awansował do finału;sport
+Zawodnik wygrał bieg;sport
+Drużyna zdobyła mistrzostwo;sport
+Sędzia zakończył mecz;sport
+Zawodnicy wyszli na boisko;sport
+Trener ogłosił skład;sport
+Drużyna straciła punkt;sport
+Sportowiec wystartował w zawodach;sport
+Zespół rozpoczął rozgrzewkę;sport
+Zawodnik zajął pierwsze miejsce;sport
+Drużyna zdobyła bramkę;sport
+Mecz rozegrano na stadionie;sport
+Zespół obronił tytuł;sport
+Zawodnik wystąpił w finale;sport
+Drużyna wygrała turniej;sport
+Trener zmienił taktykę;sport
+Zawodnik wrócił po kontuzji;sport
+Zespół przegrał finał;sport
+Drużyna zdobyła puchar;sport
+Sportowiec zakończył karierę;sport
+Rząd przyjął nową ustawę;polityka
+Premier wygłosił przemówienie;polityka
+Minister podał się do dymisji;polityka
+Sejm uchwalił budżet;polityka
+Prezydent podpisał ustawę;polityka
+Parlament rozpoczął obrady;polityka
+Rząd zapowiedział reformę;polityka
+Partia wygrała wybory;polityka
+Senat odrzucił poprawki;polityka
+Minister przedstawił projekt;polityka
+Premier spotkał się z liderami;polityka
+Sejm przyjął poprawki;polityka
+Prezydent mianował ministra;polityka
+Partia ogłosiła program;polityka
+Komisja rozpoczęła prace;polityka
+Politycy debatowali;polityka
+Rząd wprowadził zmiany;polityka
+Minister skomentował sytuację;polityka
+Senator wygłosił oświadczenie;polityka
+Rząd zatwierdził strategię;polityka
+Premier zapowiedział wybory;polityka
+Sejm odrzucił projekt ustawy;polityka
+Prezydent zawetował ustawę;polityka
+Partia utworzyła koalicję;polityka
+Minister objął stanowisko;polityka
+Rząd rozpoczął konsultacje;polityka
+Senat zatwierdził ustawę;polityka
+Parlament przyjął rezolucję;polityka
+Polityk wygłosił orędzie;polityka
+Rząd zakończył negocjacje;polityka
+Firma podpisała umowę;biznes
+Spółka przejęła konkurenta;biznes
+Zarząd ogłosił wyniki;biznes
+Bank otworzył oddział;biznes
+Firma zwiększyła zyski;biznes
+Spółka zainwestowała w rozwój;biznes
+Koncern połączył spółki;biznes
+Firma zwolniła pracowników;biznes
+Spółka rozpoczęła ekspansję;biznes
+Przedsiębiorstwo ogłosiło upadłość;biznes
+Firma wprowadziła nowy produkt;biznes
+Zarząd zatwierdził budżet;biznes
+Spółka sprzedała udziały;biznes
+Firma podpisała kontrakt;biznes
+Bank udzielił kredytu;biznes
+Przedsiębiorstwo zwiększyło produkcję;biznes
+Spółka zakończyła projekt;biznes
+Firma zmniejszyła koszty;biznes
+Koncern otworzył fabrykę;biznes
+Zarząd zmienił strategię;biznes
+Firma ogłosiła restrukturyzację;biznes
+Spółka przeprowadziła fuzję;biznes
+Bank wprowadził nową ofertę;biznes
+Firma pozyskała inwestora;biznes
+Zarząd podjął decyzję;biznes
+Spółka rozpoczęła sprzedaż;biznes
+Firma zawarła porozumienie;biznes
+Przedsiębiorstwo zwiększyło eksport;biznes
+Koncern ogłosił plan;biznes
+Zarząd zatwierdził raport;biznes
+Uczeń napisał sprawdzian;szkoła
+Nauczyciel zadał pracę domową;szkoła
+Szkoła rozpoczęła rekrutację;szkoła
+Uczeń otrzymał ocenę;szkoła
+Dyrektor zamknął szkołę;szkoła
+Klasa pojechała na wycieczkę;szkoła
+Uczniowie pisali egzamin;szkoła
+Nauczyciel prowadził lekcję;szkoła
+Szkoła zorganizowała konkurs;szkoła
+Uczeń opuścił zajęcia;szkoła
+Nauczyciel sprawdził obecność;szkoła
+Szkoła ogłosiła wyniki;szkoła
+Uczeń poprawił ocenę;szkoła
+Dyrektor przedstawił regulamin;szkoła
+Klasa rozpoczęła lekcję;szkoła
+Uczeń odpowiedział przy tablicy;szkoła
+Nauczyciel ocenił test;szkoła
+Uczniowie przygotowali prezentację;szkoła
+Szkoła otworzyła bibliotekę;szkoła
+Uczeń zapisał się na zajęcia;szkoła
+Nauczyciel przeprowadził kartkówkę;szkoła
+Szkoła zakończyła semestr;szkoła
+Uczeń otrzymał świadectwo;szkoła
+Dyrektor zwołał zebranie;szkoła
+Klasa pisała maturę;szkoła
+Nauczyciel wyjaśnił zadanie;szkoła
+Uczeń zmienił szkołę;szkoła
+Szkoła rozpoczęła rok szkolny;szkoła
+Uczeń przystąpił do egzaminu;szkoła
+Nauczyciel sprawdził prace;szkoła
+Kucharz ugotował obiad;jedzenie
+Klient zamówił pizzę;jedzenie
+Restauracja podała deser;jedzenie
+Rodzina zjadła kolację;jedzenie
+Kelner przyniósł rachunek;jedzenie
+Szef kuchni przygotował danie;jedzenie
+Dziecko zjadło kanapkę;jedzenie
+Goście jedli śniadanie;jedzenie
+Piekarz upiekł chleb;jedzenie
+Kucharz smażył mięso;jedzenie
+Klient wybrał sałatkę;jedzenie
+Restauracja serwuje obiady;jedzenie
+Kelner podał zupę;jedzenie
+Rodzina ugotowała rosół;jedzenie
+Szef kuchni doprawił potrawę;jedzenie
+Dziecko wypiło sok;jedzenie
+Gość zamówił kawę;jedzenie
+Piekarnia sprzedaje bułki;jedzenie
+Kucharz kroił warzywa;jedzenie
+Klient zapłacił za posiłek;jedzenie
+Restauracja otworzyła menu;jedzenie
+Kelner zaproponował deser;jedzenie
+Rodzina przygotowała śniadanie;jedzenie
+Szef kuchni ugotował makaron;jedzenie
+Dziecko jadło obiad;jedzenie
+Goście zamówili kolację;jedzenie
+Piekarz przygotował ciasto;jedzenie
+Kucharz podał danie;jedzenie
+Klient spróbował zupy;jedzenie
+Restauracja podała lunch;jedzenie
