@@ -3,15 +3,16 @@ import joblib
 import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.svm import SVC
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 
-TRAIN_FILE = 'learning_set.csv'
+TRAIN_FILE = 'training_set.csv'
 TEST_FILE = 'testing_set.csv'
-MODEL_FILENAME = 'event_classifier.pkl'
 
-def train_and_evaluate():
+MODEL_FILENAME = 'event_classifier_rf.pkl' 
+
+def train_and_evaluate_rf():
     print("--- 1. Ładowanie danych ---")
     try:
         df_train = pd.read_csv(TRAIN_FILE, sep=";")
@@ -20,16 +21,8 @@ def train_and_evaluate():
         df_train = df_train.dropna(subset=['text', 'label'])
         df_test = df_test.dropna(subset=['text', 'label'])
 
-        # liczba zdań w każdej kategorii
-        print(f"\nLiczba zdań w zbiorze TRENINGOWYM ({len(df_train)}):")
-        print(df_train['label'].value_counts())
-        
-        print(f"\nLiczba zdań w zbiorze TESTOWYM ({len(df_test)}):")
-        print(df_test['label'].value_counts())
-        #------
-
     except FileNotFoundError:
-        print("BŁĄD. Nie znaleziono plików csv.")
+        print("Nie znaleziono plików CSV.")
         return
 
     print("\n--- 2. Pipeline ---")
@@ -37,13 +30,15 @@ def train_and_evaluate():
     model = Pipeline([
         ('tfidf', TfidfVectorizer(
             max_features=5000,
-            ngram_range=(1, 2),  #patrzy na pary słów np "strzelił gola"
-            min_df=2             #ignoruje słowa które wystąpiły tylko raz (szum)
+            ngram_range=(1, 2),
+            min_df=2
         )),
-        ('clf', SVC(
-            kernel='linear', 
-            probability=True,
-            class_weight='balanced' #różna ilość zdań dla każdej kategorii ma mniejsze znaczenie
+        
+        ('clf', RandomForestClassifier(
+            n_estimators=100,   #liczba drzew w lesie
+            class_weight='balanced',
+            random_state=42,
+            n_jobs=-1   #wszystkie rdzenie procesora do szybszego liczenia
         )) 
     ])
 
@@ -54,25 +49,27 @@ def train_and_evaluate():
     print("\n--- 4. Ewaluacja na zbiorze testowym ---")
     predictions = model.predict(df_test['text'])
 
+    # Raport
     print(classification_report(df_test['label'], predictions))
     
     acc = accuracy_score(df_test['label'], predictions)
     print(f"Dokładność (Accuracy): {acc:.4f}")
 
-    print("\n--- 5. generowanie macierzy pomyłek ---")
+    print("\n--- 5. Generowanie macierzy pomylek ---")
     cm = confusion_matrix(df_test['label'], predictions)
     labels = sorted(df_test['label'].unique())
 
     plt.figure(figsize=(10, 8))
-    sns.heatmap(cm, annot=True, fmt='d', xticklabels=labels, yticklabels=labels, cmap='Blues')
+    sns.heatmap(cm, annot=True, fmt='d', xticklabels=labels, yticklabels=labels, cmap='Greens') # Zmienilem kolor na zielony dla rozróżnienia
     plt.ylabel('Prawdziwa kategoria')
     plt.xlabel('Przewidziana kategoria')
-    plt.title('Macierz Pomyłek')
+    plt.title('Macierz Pomyłek - Random Forest')
     plt.show()
+    plt.savefig("macierz_pomylek_rf.png", dpi=300, bbox_inches="tight")
 
     print(f"\n--- 6. Zapisywanie modelu ---")
     joblib.dump(model, MODEL_FILENAME)
-    print("Model zapisany.")
+    print("Model zapisany")
 
 if __name__ == "__main__":
-    train_and_evaluate()
+    train_and_evaluate_rf()
